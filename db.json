@@ -1,0 +1,18 @@
+{
+ "perfil": {
+    "nome": "Mateus",
+    "idade": 18
+ },"endereço": {
+    "rua": "Rua do mateus",
+    "bairro": "Bairro do mateus",
+    "cep": "67676-767",
+    "uf": "PR"
+ }, "escolaridade": {
+    "curso": "Ensino médio",
+    "ano": 3,
+    "escola": "Otalipio",
+    "conclusão": "2026"
+ }
+ 
+
+}
